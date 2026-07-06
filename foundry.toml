@@ -1,0 +1,23 @@
+[profile.default]
+solc = "0.8.27"
+evm_version = "cancun"
+optimizer = true
+optimizer_runs = 200
+libs = ["dependencies"]
+auto_detect_remappings = false
+
+[dependencies]
+forge-std = "1.14.0"
+"@fhevm-solidity" = "0.11.1"
+"@openzeppelin-contracts" = "5.1.0"
+"@openzeppelin-confidential-contracts" = { version = "7ac7cee", git = "https://github.com/OpenZeppelin/openzeppelin-confidential-contracts.git", rev = "7ac7cee" }
+"@encrypted-types" = "0.0.4"
+# Pinned to the same commit as the sibling runtime checkout that runs deploy-local.sh.
+forge-fhevm = { version = "1bbab7f", git = "https://github.com/zama-ai/forge-fhevm.git", rev = "1bbab7f06506dca16d750cb81060d052bcce2dc5" }
+
+[soldeer]
+remappings_version = false
+recursive_deps = true
+
+[fmt]
+line_length = 120
